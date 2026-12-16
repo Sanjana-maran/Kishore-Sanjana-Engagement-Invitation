@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//aikathekedaar//invite//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270208T123000Z-KishoreRajaduraiSanjanaManimaranEngagement@aikathekedaar.in
+DTSTAMP:20261216T193252Z
+DTSTART:20270208T123000Z
+DTEND:20270208T173000Z
+SUMMARY:Kishore Rajadurai & Sanjana Manimaran Engagement
+LOCATION:KMS Mahal\, No #1\, Pallavaram - Thoraipakkam\, 200 Feet Radial Rd\, Old Pallavaram\, Chennai\, Tamil Nadu 600117
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Kishore Rajadurai & Sanjana Manimaran Engagement
+END:VALARM
+END:VEVENT
+END:VCALENDAR
